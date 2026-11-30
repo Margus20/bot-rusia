@@ -1,0 +1,4 @@
+waha-python
+feedparser
+pytz
+requests
